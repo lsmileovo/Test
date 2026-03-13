@@ -1,0 +1,30 @@
+name: AoP-SAM
+channels:
+  - pytorch
+  - nvidia
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.9
+  - pip
+  - pytorch=2.4
+  - torchvision=0.19
+  - torchaudio=2.4
+  - pytorch-cuda=12.1
+  - pip:
+      - timm==1.0.9
+      - opencv-python
+      - numpy
+      - scipy
+      - pandas
+      - scikit-image
+      - matplotlib
+      - seaborn
+      - pycocotools
+      - tqdm
+      - pillow
+      - imageio
+      - huggingface-hub
+      - safetensors
+      - pyyaml
+      - -e .

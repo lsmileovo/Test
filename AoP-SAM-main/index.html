@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <!-- Meta tags for social media banners, these should be filled in appropriatly as they are your "business card" -->
+  <!-- Replace the content tag with appropriate information -->
+  <meta name="description" content="DESCRIPTION META TAG">
+  <meta property="og:title" content="SOCIAL MEDIA TITLE TAG"/>
+  <meta property="og:description" content="SOCIAL MEDIA DESCRIPTION TAG TAG"/>
+  <meta property="og:url" content="URL OF THE WEBSITE"/>
+  <!-- Path to banner image, should be in the path listed below. Optimal dimenssions are 1200X630-->
+  <meta property="og:image" content="static/image/your_banner_image.png" />
+  <meta property="og:image:width" content="1200"/>
+  <meta property="og:image:height" content="630"/>
+
+
+  <meta name="twitter:title" content="TWITTER BANNER TITLE META TAG">
+  <meta name="twitter:description" content="TWITTER BANNER DESCRIPTION META TAG">
+  <!-- Path to banner image, should be in the path listed below. Optimal dimenssions are 1200X600-->
+  <meta name="twitter:image" content="static/images/your_twitter_banner_image.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <!-- Keywords for your paper to be indexed by-->
+  <meta name="keywords" content="KEYWORDS SHOULD BE PLACED HERE">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+
+  <title>AoP-SAM</title>
+  <link rel="icon" type="image/x-icon" href="static/images/favicon.ico"> 
+     <!-- Here: you may change to a favicon! We are using an SVG for faster load times and max quality -->
+  <!-- <link rel="icon" type="image/svg" href='static/images/icon.svg' /> -->
+  <link href="https://fonts.googleapis.com/css?family=Google+Sans|Noto+Sans|Castoro"
+  rel="stylesheet">
+
+
+  <link rel="stylesheet" href="static/css/bulma.min.css">
+  <link rel="stylesheet" href="static/css/bulma-carousel.min.css">
+  <link rel="stylesheet" href="static/css/bulma-slider.min.css">
+  <link rel="stylesheet" href="static/css/fontawesome.all.min.css">
+  <link rel="stylesheet"
+  href="https://cdn.jsdelivr.net/gh/jpswalsh/academicons@1/css/academicons.min.css">
+  <link rel="stylesheet" href="static/css/index.css">
+  <link rel="stylesheet" href="static/css/code.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" integrity="sha384-nB0miv6/jRmo5UMMR1wu3Gz6NLsoTkbqJghGIsx//Rlm+ZU03BU6SQNC66uf4l5+" crossorigin="anonymous">
+
+    
+  <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+  <script src="https://documentcloud.adobe.com/view-sdk/main.js"></script>
+  <script defer src="static/js/fontawesome.all.min.js"></script>
+  <script src="static/js/bulma-carousel.min.js"></script>
+  <script src="static/js/bulma-slider.min.js"></script>
+  <script src="static/js/index.js"></script>
+  <script src="static/js/copy-button.js"></script>
+  <textarea id="hidden-textarea" style="position: absolute; left: -9999px;" aria-hidden="true"></textarea>
+
+
+<!-- Note: comment below if not needed for faster loading -->
+<!-- Syntax highlighting for code cells -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/styles/default.min.css">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/highlight.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/languages/python.min.js"></script>
+<script>hljs.highlightAll();</script>
+
+<!-- Math rendering -->
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js" integrity="sha384-7zkQWkzuo3B5mTepMUcHkMB5jZaolc2xDwL6VFqjFALcbeS9Ggm/Yr2r3Dy4lfFg" crossorigin="anonymous"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js" integrity="sha384-43gviWU0YVjaDtb/GhzOouOXtZMP/7XUzwPTstBeZFe/+rCMvRwr4yROQP43s0Xk" crossorigin="anonymous"
+    onload="renderMathInElement(document.body);"></script>
+
+
+</head>
+
+<body>
+
+  <section class="hero">
+    <div class="hero-body">
+      <div class="container is-max-desktop">
+        <div class="columns is-centered">
+          <div class="column has-text-centered">
+            <h1 class="title is-1 publication-title">AoP-SAM: Automation of Prompts for Efficient Segmentation</h1>
+            <div class="is-size-5 publication-authors">
+              <span class="author-block">
+                <a href="https://castlab.kaist.ac.kr/our-team/yi-chen/">Yi Chen</a>,</span>
+              <span class="author-block">
+                <a href="https://castlab.kaist.ac.kr/our-team/muyoung-son/">Muyoung Son</a>,</span>
+              <span class="author-block">
+                <a href="https://cbhua.github.io/">Chuanbo Hua</a>,</span>
+              <span class="author-block">
+                <a href="https://castlab.kaist.ac.kr/our-team/joo-young-kim/">Joo-Young Kim</a>
+              </span>
+            </div>
+
+            <div class="is-size-5 publication-authors">
+              <!-- <span class="author-block">KAIST, Korea Advanced Institute of Science and Technology</span> -->
+              <span class="author-block">Korea Advanced Institute of Science and Technology (KAIST)</span>
+            </div>
+
+            <div class="column has-text-centered">
+              <div class="publication-links">
+                   <!-- Arxiv link -->
+                <span class="link-block">
+                  <a href="https://arxiv.org/abs/2403.XXXXX" target="_blank"
+                  class="external-link button is-normal is-rounded is-dark">
+                  <span class="icon">
+                    <i class="ai ai-arxiv"></i>
+                  </span>
+                  <span>arXiv</span>
+                </a>
+              </span>
+
+              <!-- Proceeding Link -->
+              <span class="link-block">
+                <a href="https://ojs.aaai.org/index.php/AAAI/article/view/32228" target="_blank"
+                class="external-link button is-normal is-rounded is-dark">
+                <span class="icon">
+                  <i class="fas fa-file-pdf"></i>
+                </span>
+                <span>Proceeding</span>
+              </a>
+            </span>
+
+            <!-- Github link -->
+            <span class="link-block">
+              <a href="https://github.com/Chen1Yi1/AoP-SAM" target="_blank"
+              class="external-link button is-normal is-rounded is-dark">
+              <span class="icon">
+                <i class="fab fa-github"></i>
+              </span>
+              <span>Code</span>
+            </a>
+          </span>
+
+          <!-- PDF Link -->
+          <span class="link-block">
+            <a href="static/pdfs/AoP-SAM.pdf" target="_blank"
+            class="external-link button is-normal is-rounded is-dark">
+            <span class="icon">
+              <i class="fas fa-file-pdf"></i>
+            </span>
+            <span>Paper</span>
+          </a>
+        </span>
+      </div>
+    </div>
+  </div>
+</div>
+</section>
+
+
+<!-- Image carousel -->
+<section class="hero is-small">
+  <div class="hero-body">
+    <div class="container">
+      <div class="item">
+        <img src="static/images/intro.jpg" alt="MY ALT TEXT"/>
+      </div>
+    </div>
+  </div>
+</section>
+<!-- End image carousel -->
+
+<!-- Paper abstract -->
+<section class="section hero is-light">
+  <div class="container is-max-desktop">
+    <div class="columns is-centered has-text-centered">
+      <div class="column is-four-fifths">
+        <h2 class="title is-3">Abstract</h2>
+        <div class="content has-text-justified">
+          <p>
+            The Segment Anything Model (SAM) is a powerful foundation model for image segmentation, showing robust zero-shot generalization through prompt engineering. 
+            However, relying on manual prompts is impractical for real-world applications, particularly in scenarios where rapid prompt provision and resource efficiency are crucial.
+            In this paper, we propose the Automation of Prompts for SAM (AoP-SAM), a novel approach that learns to generate essential prompts in optimal locations automatically. AoP-SAM enhances SAM's efficiency and usability by eliminating manual input, making it better suited for real-world tasks. Our approach employs a lightweight yet efficient Prompt Predictor model that detects key entities across images and identifies the optimal regions for placing prompt candidates. This method leverages SAM's image embeddings, preserving its zero-shot generalization capabilities without requiring fine-tuning. 
+            Additionally, we introduce a test-time instance-level Adaptive Sampling and Filtering mechanism that generates prompts in a coarse-to-fine manner. This notably enhances both prompt and mask generation efficiency by reducing computational overhead and minimizing redundant mask refinements.
+            Evaluations of three datasets demonstrate that AoP-SAM substantially improves both prompt generation efficiency and mask generation accuracy, making SAM more effective for automated segmentation tasks.
+          </p>
+          <p>
+            <b>Our contributions are as follows:</b>
+            <ul>
+              <li>We propose AoP-SAM, a novel approach that automatically predicts and generates prompts effectively and efficiently, eliminating the need for manual provision of prompts tailored to each general image.</li>
+              <li>We introduce a simple yet efficient prompt prediction method that utilizes SAM's computed data to pinpoint potential prompt locations. Additionally, ASF ensures that only the most essential prompts are utilized in a coarse-to-fine selection process, thereby enhancing overall segmentation efficiency.</li>
+              <li>Extensive experiments on three benchmarks (SA-1B, COCO, and LVIS) have shown the effectiveness of our proposed AoP-SAM, achieving state-of-the-art performance in both accuracy and efficiency.</li>
+            </ul>
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<!-- End paper abstract -->
+
+<!-- Methodology-->
+<section class="section hero">
+  <div class="container is-max-desktop">
+    <div class="columns is-centered has-text-centered">
+      <div class="column is-four-fifths">
+        <h2 class="title is-3">Methodology</h2>
+        <img src="static/images/overview.png" alt="Methodology" style="width: 100%; height: auto;">
+        <p class="has-text-centered"><i>Overview of the AoP-SAM pipeline.</i></p>
+        <div class="content has-text-justified">
+          <ul>
+            <li><b>Prompt Predictor:</b> Utilizes a dual-encoder architecture (CNN + ViT) to process both original image and SAM's embeddings. Generates a Prompt Confidence Map (PCM) highlighting optimal regions for prompt placement.</li>
+            <li><b>ASF Coarse Processing:</b> Applies Gaussian filtering to PCM to reduce noise and identify local maxima, serving as initial prompt candidates.</li>
+            <li><b>ASF Fine Filtering:</b> Creates a Prompt Elimination Map (PEM) using cosine similarity between image features and reference masks. Removes redundant prompts, ensuring only essential ones remain for final mask generation.</li>
+            <li><b>Training:</b> Leverages SA-1B dataset with over 1B masks and prompts. Uses point prompts as ground truth with MSELoss and Adam optimization.</li>
+          </ul>
+        </div>
+        <h2 class="title is-3">Key Results</h2>
+        <img src="static/images/tables.png" alt="Results" style="width: 100%; height: auto;">
+        <div class="content has-text-justified">
+          <p>
+            <b>Performance Highlights:</b>
+          </p>
+          <ul>
+            <li>Achieves highest <b>mIoU</b> scores across all datasets and encoders, outperforming methods using bounding box prompts.</li>
+            <li>Demonstrates excellent computational efficiency with fast inference (0.122s latency) and low memory usage (6.6GB peak).</li>
+            <li>Surpasses both baseline methods (AMG-S, AMG-D) and advanced approaches (OAS), achieving better balance between segmentation accuracy and prompt generation efficiency.</li>
+            <li>Maintains high performance while keeping resource usage within practical limits, suitable for real-world applications.</li>
+          </ul>
+          <p><b>Parameter Analysis:</b></p>
+          <ul>
+            <li><b>Sampling Smoothing Factor:</b> Impacts the coverage area of Gaussian filtering; larger factors provide stronger smoothing and reduce memory usage.</li>
+            <li><b>Confidence Intensity Threshold & Prompt Spacing Factor:</b> Optimize point prompt generation from confidence maps, ensuring accurate and reliable point selection.</li>
+            <li><b>Prompt Elimination Threshold:</b> Controls the balance between efficiency and accuracy; lower thresholds increase prompt removal ratio for faster mask generation with minimal accuracy trade-off.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<!-- End Methodology -->
+
+
+
+<!-- Paper poster -->
+<section class="hero is-small is-light">
+  <div class="hero-body">
+    <div class="container">
+      <h2 class="title">Poster</h2>
+
+      <iframe  src="static/pdfs/poster.pdf" width="100%" height="550">
+          </iframe>
+        
+      </div>
+    </div>
+  </section>
+<!--End paper poster -->
+
+
+<section class="section" id="Acknowledgements">
+  <div class="container is-max-desktop content">
+    <!-- Acknowledgements -->
+    <h2 class="title">Acknowledgements</h2>
+    <p>
+      This website's template was designed based on the <a href="https://github.com/ai4co/research-project-page-template">AI4CO Template</a>. 
+      This work was supported by Institute of Information & Communications Technology Planning & Evaluation (IITP) grant funded by the Korea governments(MSIT)(No. 2022-0-01036, Development of Ultra-Performance PIM Processor Soc with PFLOPS-Performance and GByte-Memory & No.2022-0-01037, Development of High Performance Processing-In-Memory Technology based on DRAM). 
+      The authors sincerely thank Adiwena Putra for feedback on an earlier draft.
+      AoP-SAM is built on the foundation of <a href="https://segment-anything.com/">SAM</a>; please adhere to the SAM license. We are thankful to all the authors for their outstanding contributions.
+    </p>
+    <!-- License -->
+    <h2 class="title">License</h2>
+      <p>
+        This paper is published at the AAAI Conference on Artificial Intelligence (AAAI).  
+        The copyright is held by the Association for the Advancement of Artificial Intelligence.  
+        © 2025 AAAI. All rights reserved.  
+        No datasets or supplementary materials are released with this paper.  
+        For implementation or collaboration inquiries, please contact the authors.
+      </p>
+    <!-- BibTeX citation -->
+    <h2 class="title">BibTeX</h2>
+    <p>
+      If you find our work helpful, please kindly cite us using the following reference:
+    </p>
+    <div class="code-container">
+      <pre><code class="code-content language-text">@inproceedings{chen2024aopsam,
+    title={AoP-SAM: Automation of Prompts for Efficient Segmentation},
+    author={Chen, Yi and Son, Muyoung and Hua, Chuanbo and Kim, Joo-Young},
+    booktitle={AAAI Conference on Artificial Intelligence},
+    year={2024},
+    organization={AAAI}
+}</code></pre>
+      <button class="copy-button" aria-label="Copy to clipboard">
+        <svg class="copy-icon" viewBox="0 0 16 16">
+          <path fill-rule="evenodd" d="M0 6.75C0 5.784.784 5 1.75 5h1.5a.75.75 0 010 1.5h-1.5a.25.25 0 00-.25.25v7.5c0 .138.112.25.25.25h7.5a.25.25 0 00.25-.25v-1.5a.75.75 0 011.5 0v1.5A1.75 1.75 0 019.25 16h-7.5A1.75 1.75 0 010 14.25v-7.5z"></path><path fill-rule="evenodd" d="M5 1.75C5 .784 5.784 0 6.75 0h7.5C15.216 0 16 .784 16 1.75v7.5A1.75 1.75 0 0114.25 11h-7.5A1.75 1.75 0 015 9.25v-7.5zm1.75-.25a.25.25 0 00-.25.25v7.5c0 .138.112.25.25.25h7.5a.25.25 0 00.25-.25v-7.5a.25.25 0 00-.25-.25h-7.5z"></path>
+        </svg>
+        <svg class="checkmark-icon" viewBox="0 0 16 16">
+          <path fill-rule="evenodd" d="M13.78 4.22a.75.75 0 010 1.06l-7.25 7.25a.75.75 0 01-1.06 0L2.22 9.28a.75.75 0 011.06-1.06L6 10.94l6.72-6.72a.75.75 0 011.06 0z"></path>
+        </svg>
+      </button>
+      <div class="copy-tooltip">Copy to clipboard</div>
+    </div>
+  </div>
+</section>
+    
+</section>
+
+
+<footer class="footer">
+  <div class="container">
+    <div class="columns is-centered">
+      <div class="column is-8">
+        <div class="content">
+          <p class="has-text-centered">
+            2025 AoP-SAM @ Yi Chen, Muyoung Son, Chuanbo Hua, Joo-Young Kim
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
+</footer>
+
+  </body>
+  </html>
